@@ -2,7 +2,7 @@
 
 # Mods de exemplo
 
-Os exemplos ficam em [`link-span-examples`](https://github.com/BaiterYamato/link-span-examples), separados do core. Não acompanham o checkout do core. Uma release pode selecionar um demo individual, como o Shovel Demo do RC10, sem incluir todo o repositório de exemplos.
+Os exemplos ficam em [`link-span-examples`](https://github.com/BaiterYamato/link-span-examples), separados do core. Não acompanham o checkout do core. A release `sdk-v1.0.0` entrega os 14 mods provados (13 mods upstream + `LinkSpan-NEI 0.3.26`); os demos antigos do RC10 listados abaixo permanecem no repositório para referência e port pós-v1.0.
 
 ## Pastas Lua (23)
 
@@ -40,7 +40,7 @@ Para um exemplo só Lua, copie a pasta para `mods/`, valide pela CLI do core e r
 
 ## Demos nativos OoT
 
-A maioria dos manifestos nativos é gerada por scripts de empacotamento, em vez de ficar na pasta do demo. Os manifestos gerados declaram `games = ["oot"]` e uma faixa de API que inclui 0.5.0. Compile com o SDK OoT correspondente; execute os scripts a partir de um checkout do host, com caminhos explícitos quando necessário. Veja [Mods nativos](Native-Mods-pt-BR).
+Na `sdk-v1.0.0`, mods nativos usam `api = ">=1.0.0 <2.0.0"`, `engine = "upstream"` (ou `"extended"` quando necessário), ABI `1.4` e `host_layout_id = "25059b7c..."` portátil. Demos antigos na tabela abaixo seguem na linha 0.5.0 / ABI 1.2 até serem portados. Compile com o SDK OoT correspondente; veja [Mods nativos](Native-Mods-pt-BR).
 
 | Pasta / id do pacote | Fonte do manifesto | ABI | O que mostra (OoT) |
 |---|---|---|---|

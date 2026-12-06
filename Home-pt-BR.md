@@ -2,7 +2,7 @@
 
 # Wiki do Link-Span
 
-O Link-Span é um modloader Lua 5.4 compartilhado para Ocarina of Time no Shipwright e Majora's Mask no 2Ship2Harkinian. A API Lua é **0.5.0**. Um mod que usa a API comum pode atender aos dois jogos; recursos específicos dependem das capabilities do host.
+O Link-Span é um modloader Lua 5.4 compartilhado para Ocarina of Time no Shipwright e Majora's Mask no 2Ship2Harkinian. A API Lua é **1.0.0** (`kApiVersion = "1.0.0"`, ABI C nativa **1.4**). O corte `sdk-v1.0.0` cobre Ocarina of Time (Shipwright 9.3.0 + SDK 1.0.0 + 14 mods provados); o MM segue na linha anterior até sua fatia própria. Recursos específicos dependem das capabilities do host.
 
 ## Comece por uma tarefa
 
@@ -23,7 +23,7 @@ O Link-Span é um modloader Lua 5.4 compartilhado para Ocarina of Time no Shipwr
 - Namespaces de recursos entre mundos e launcher para seleção de jogo e viagens, quando os hosts instalados oferecem suporte.
 - Providers nativos e core extensions. Código nativo roda no processo do jogo; o isolamento Lua não cria uma sandbox para DLLs.
 
-A instalação OoT descrita aqui usa o **overlay oot-0.5.0 RC10 para Shipwright 9.3.0**. MM e launcher têm requisitos próprios; veja [Primeiros passos](Getting-Started-pt-BR).
+A instalação OoT descrita aqui usa o **overlay `sdk-v1.0.0` para Shipwright 9.3.0** (layout portátil `25059b7c`). Com `mods/` vazia, o host mantém o comportamento do Shipwright 9.3.0 (`engine = "upstream"`). MM e launcher têm requisitos próprios; veja [Primeiros passos](Getting-Started-pt-BR).
 
 ## Referências completas
 

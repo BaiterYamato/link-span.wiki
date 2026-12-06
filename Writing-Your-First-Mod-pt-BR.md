@@ -10,7 +10,8 @@ Crie `first-mod/manifest.toml` e `first-mod/main.lua`. Para os comandos abaixo, 
 id = "yourname.first_mod"
 name = "First Mod"
 version = "0.1.0"
-api = ">=0.5.0 <0.6.0"
+api = ">=1.0.0 <2.0.0"
+engine = "upstream"
 entrypoint = "main.lua"
 games = ["oot", "mm"]
 ```
@@ -23,7 +24,7 @@ ship.events.on("game.ready", function()
 end)
 ```
 
-Essa faixa atende à API Lua atual **0.5.0**. Amplie-a só depois de conferir a compatibilidade. A versão do manifesto é a versão do seu mod, não a da API.
+Essa faixa atende à API Lua atual **1.0.0** (`engine = "upstream"` mantém o motor original do Shipwright 9.3.0). Amplie-a só depois de conferir a compatibilidade. A versão do manifesto é a versão do seu mod, não a da API.
 
 ## 2. Acrescente uma hotkey
 

@@ -10,7 +10,8 @@ Create `first-mod/manifest.toml` and `first-mod/main.lua`. You can work in a cor
 id = "yourname.first_mod"
 name = "First Mod"
 version = "0.1.0"
-api = ">=0.5.0 <0.6.0"
+api = ">=1.0.0 <2.0.0"
+engine = "upstream"
 entrypoint = "main.lua"
 games = ["oot", "mm"]
 ```
@@ -23,7 +24,7 @@ ship.events.on("game.ready", function()
 end)
 ```
 
-This range targets the current Lua API **0.5.0**. Expand it only after checking compatibility. The manifest's version is your mod's version, not the API version.
+This range targets the current Lua API **1.0.0** (`engine = "upstream"` keeps Shipwright 9.3.0's unmodified engine active). Expand it only after checking compatibility. The manifest's version is your mod's version, not the API version.
 
 ## 2. Add a hotkey
 
