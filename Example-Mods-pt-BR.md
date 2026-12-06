@@ -40,7 +40,7 @@ Para um exemplo só Lua, copie a pasta para `mods/`, valide pela CLI do core e r
 
 ## Demos nativos OoT
 
-Na `sdk-v1.0.0`, mods nativos usam `api = ">=1.0.0 <2.0.0"`, `engine = "upstream"` (ou `"extended"` quando necessário), ABI `1.4` e `host_layout_id = "25059b7c..."` portátil. Demos antigos na tabela abaixo seguem na linha 0.5.0 / ABI 1.2 até serem portados. Compile com o SDK OoT correspondente; veja [Mods nativos](Native-Mods-pt-BR).
+Na `sdk-v1.0.0`, mods nativos usam `api = ">=1.0.0 <2.0.0"`, `engine = "upstream"` (ou `"extended"` quando necessário), ABI `1.4` e `host_layout_id = "25059b7ca99130c28e83f99f08db451a752ecee3d5a5bf0e2341b9ca18dc2ae1"` portátil. Demos antigos na tabela abaixo seguem na linha 0.5.0 / ABI 1.2 até serem portados. Compile com o SDK OoT correspondente; veja [Mods nativos](Native-Mods-pt-BR).
 
 | Pasta / id do pacote | Fonte do manifesto | ABI | O que mostra (OoT) |
 |---|---|---|---|

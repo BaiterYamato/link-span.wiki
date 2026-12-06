@@ -6,7 +6,7 @@ A native mod packages Lua with a C/C++ provider library. Lua calls the mod's pri
 
 ## Use the matching OoT SDK
 
-Download the `sdk-v1.0.0` **`LinkSpan-OoT-SDK-sdk-v1.0.0-layout-25059b7c-Win64.zip`** alongside the matching host release. Extract it outside the game folder. The SDK is not a mod: do not put it in `mods/`.
+Download the [`sdk-v1.0.0`](https://github.com/BaiterYamato/link-span/releases/tag/sdk-v1.0.0) [**`LinkSpan-OoT-SDK-sdk-v1.0.0-layout-25059b7c-Win64.zip`**](https://github.com/BaiterYamato/link-span/releases/download/sdk-v1.0.0/LinkSpan-OoT-SDK-sdk-v1.0.0-layout-25059b7c-Win64.zip) (SHA-256 `2913cf0f03fe3c3862611e2883095d74eb4b9533d5939d8f86068c3d778739d7`) alongside the matching host release. Extract it outside the game folder. The SDK is not a mod: do not put it in `mods/`.
 
 Read `AUTHOR-GUIDE.md`, `OOT-NATIVE-CONTRACT.md` and `linkspan-sdk.json` in the SDK. Use the MSVC version recorded there. A host source build exports `build/x64/native-sdk/Release/OotNativeSdk.cmake`; set `OOT_NATIVE_SDK` to the actual `OotNativeSdk.cmake` in your extracted SDK or build.
 

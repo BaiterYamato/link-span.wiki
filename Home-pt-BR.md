@@ -23,7 +23,7 @@ O Link-Span é um modloader Lua 5.4 compartilhado para Ocarina of Time no Shipwr
 - Namespaces de recursos entre mundos e launcher para seleção de jogo e viagens, quando os hosts instalados oferecem suporte.
 - Providers nativos e core extensions. Código nativo roda no processo do jogo; o isolamento Lua não cria uma sandbox para DLLs.
 
-A instalação OoT descrita aqui usa o **overlay `sdk-v1.0.0` para Shipwright 9.3.0** (layout portátil `25059b7c`). Com `mods/` vazia, o host mantém o comportamento do Shipwright 9.3.0 (`engine = "upstream"`). MM e launcher têm requisitos próprios; veja [Primeiros passos](Getting-Started-pt-BR).
+A instalação OoT descrita aqui usa o [**overlay `sdk-v1.0.0` para Shipwright 9.3.0**](https://github.com/BaiterYamato/link-span/releases/tag/sdk-v1.0.0) (layout portátil `25059b7c`, [`SHA256SUMS.txt`](https://github.com/BaiterYamato/link-span/releases/download/sdk-v1.0.0/SHA256SUMS.txt)). Com `mods/` vazia, o host mantém o comportamento do Shipwright 9.3.0 (`engine = "upstream"`). MM e launcher têm requisitos próprios; veja [Primeiros passos](Getting-Started-pt-BR).
 
 ## Referências completas
 

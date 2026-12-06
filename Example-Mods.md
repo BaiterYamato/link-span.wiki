@@ -40,7 +40,7 @@ For a pure Lua example, copy its folder to `mods/`, validate it with the core CL
 
 ## Native OoT demos
 
-For `sdk-v1.0.0`, native mods target `api = ">=1.0.0 <2.0.0"`, `engine = "upstream"` (or `"extended"` when needed), ABI `1.4` and portable `host_layout_id = "25059b7c..."`. Older demos in the table below still target the 0.5.0 / ABI 1.2 line until ported. Compile with the matching OoT SDK; see [Native Mods](Native-Mods).
+For `sdk-v1.0.0`, native mods target `api = ">=1.0.0 <2.0.0"`, `engine = "upstream"` (or `"extended"` when needed), ABI `1.4` and portable `host_layout_id = "25059b7ca99130c28e83f99f08db451a752ecee3d5a5bf0e2341b9ca18dc2ae1"`. Older demos in the table below still target the 0.5.0 / ABI 1.2 line until ported. Compile with the matching OoT SDK; see [Native Mods](Native-Mods).
 
 | Folder / package id | Manifest source | ABI | What it shows (OoT) |
 |---|---|---|---|
